@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="255" viewBox="0 0 900 255">
+  <defs>
+    <radialGradient id="crimsonGlow" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#260912"/>
+      <stop offset="60%" stop-color="#14080D"/>
+      <stop offset="100%" stop-color="#0E070B"/>
+    </radialGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#F25252" fill-opacity="0.03"/>
+    </pattern>
+    <clipPath id="panelClip">
+      <polygon points="14,4 886,4 896,14 896,241 886,251 14,251 4,241 4,14"/>
+    </clipPath>
+    <style>
+      .ui { font-family: 'DIN Condensed', 'Barlow Condensed', 'Bahnschrift', 'Arial Narrow', 'Segoe UI', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes blinkDot {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      .dot { animation: blinkDot 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <g clip-path="url(#panelClip)">
+    <rect x="0" y="0" width="900" height="255" fill="url(#crimsonGlow)"/>
+    <rect x="0" y="0" width="900" height="255" fill="url(#scanlines)"/>
+    <rect x="4" y="4" width="892" height="34" fill="#140B10"/>
+    <line x1="4" y1="38" x2="896" y2="38" stroke="#F25252" stroke-width="1" stroke-opacity="0.55"/>
+  </g>
+
+  <!-- Outer Frame & Corner Ticks -->
+  <polygon points="14,4 886,4 896,14 896,241 886,251 14,251 4,241 4,14" fill="none" stroke="#F25252" stroke-width="1" stroke-opacity="0.7"/>
+  <polyline points="4,28 4,14 14,4 44,4" fill="none" stroke="#D0ED57" stroke-width="2"/>
+  <polyline points="856,4 886,4 896,14 896,28" fill="none" stroke="#F25252" stroke-width="2"/>
+  <polyline points="4,227 4,241 14,251 44,251" fill="none" stroke="#F25252" stroke-width="2"/>
+  <polyline points="856,251 886,251 896,241 896,227" fill="none" stroke="#4CF2FF" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="24" y="15" width="5" height="14" fill="#D0ED57"/>
+  <text x="38" y="27" class="ui" font-size="15" font-weight="800" fill="#D0ED57" letter-spacing="1.6">JOURNAL // ACTIVE GIGS</text>
+  <text x="874" y="26" class="mono" font-size="10.5" font-weight="700" fill="#4CF2FF" text-anchor="end">TRACKED: 03</text>
+
+  <!-- CARD 1: GIG_01 // MAINLINE PORT -->
+  <polygon points="24,52 284,52 294,62 294,234 34,234 24,224" fill="#110D0C" fill-opacity="0.94" stroke="#F25252" stroke-width="1" stroke-opacity="0.7"/>
+  <rect x="24" y="52" width="4" height="172" fill="#D0ED57"/>
+  <text x="38" y="72" class="ui" font-size="11.5" font-weight="700" fill="#9A858C" letter-spacing="1">GIG_01 // MAINLINE PORT</text>
+  <polygon points="214,59 276,59 282,65 282,77 220,77 214,71" fill="#D0ED57"/>
+  <text x="248" y="72" class="ui" font-size="10.5" font-weight="800" fill="#0E070B" text-anchor="middle" letter-spacing="0.8">TRACKED</text>
+
+  <text x="38" y="100" class="mono" font-size="13.5" font-weight="800" fill="#F2ECEE">Lenovo TB-7304X Linux</text>
+  <line x1="38" y1="111" x2="278" y2="111" stroke="#F25252" stroke-width="0.8" stroke-opacity="0.4"/>
+
+  <text x="38" y="133" class="mono" font-size="10.5" fill="#D0ED57">&gt; <tspan fill="#F2ECEE">MT8735D / MT6735M SoC</tspan></text>
+  <text x="38" y="153" class="mono" font-size="10.5" fill="#D0ED57">&gt; <tspan fill="#9A858C">Linux 6.1.9+ · DRM/DSI</tspan></text>
+  <text x="38" y="173" class="mono" font-size="10.5" fill="#D0ED57">&gt; <tspan fill="#9A858C">Panfrost Mali-T720 GPU</tspan></text>
+  <text x="38" y="193" class="mono" font-size="10.5" fill="#D0ED57">&gt; <tspan fill="#9A858C">MT6625L Wi-Fi · SMP · Phosh</tspan></text>
+
+  <circle cx="42" cy="216" r="3" fill="#D0ED57" class="dot"/>
+  <text x="52" y="220" class="mono" font-size="9.5" font-weight="700" fill="#D0ED57">TARGET: HARDWARE_BRINGUP</text>
+
+  <!-- CARD 2: GIG_02 // INTERFACE -->
+  <polygon points="315,52 575,52 585,62 585,234 325,234 315,224" fill="#110D0C" fill-opacity="0.94" stroke="#F25252" stroke-width="1" stroke-opacity="0.7"/>
+  <rect x="315" y="52" width="4" height="172" fill="#4CF2FF"/>
+  <text x="329" y="72" class="ui" font-size="11.5" font-weight="700" fill="#9A858C" letter-spacing="1">GIG_02 // INTERFACE</text>
+  <polygon points="505,59 567,59 573,65 573,77 511,77 505,71" fill="#4CF2FF"/>
+  <text x="539" y="72" class="ui" font-size="10.5" font-weight="800" fill="#0E070B" text-anchor="middle" letter-spacing="0.8">ACTIVE</text>
+
+  <text x="329" y="100" class="mono" font-size="13.5" font-weight="800" fill="#F2ECEE">Flutter &amp; Dart Apps</text>
+  <line x1="329" y1="111" x2="569" y2="111" stroke="#F25252" stroke-width="0.8" stroke-opacity="0.4"/>
+
+  <text x="329" y="133" class="mono" font-size="10.5" fill="#4CF2FF">&gt; <tspan fill="#F2ECEE">Cross-platform mobile &amp; desktop</tspan></text>
+  <text x="329" y="153" class="mono" font-size="10.5" fill="#4CF2FF">&gt; <tspan fill="#9A858C">Custom HUD-style UI &amp; motion</tspan></text>
+  <text x="329" y="173" class="mono" font-size="10.5" fill="#4CF2FF">&gt; <tspan fill="#9A858C">Clean state &amp; API integration</tspan></text>
+  <text x="329" y="193" class="mono" font-size="10.5" fill="#4CF2FF">&gt; <tspan fill="#9A858C">Responsive fluid ergonomics</tspan></text>
+
+  <circle cx="333" cy="216" r="3" fill="#4CF2FF" class="dot"/>
+  <text x="343" y="220" class="mono" font-size="9.5" font-weight="700" fill="#4CF2FF">TARGET: OPTICS_EXPERIENCE</text>
+
+  <!-- CARD 3: GIG_03 // ICE BREAKER -->
+  <polygon points="606,52 866,52 876,62 876,234 616,234 606,224" fill="#110D0C" fill-opacity="0.94" stroke="#F25252" stroke-width="1" stroke-opacity="0.7"/>
+  <rect x="606" y="52" width="4" height="172" fill="#F25252"/>
+  <text x="620" y="72" class="ui" font-size="11.5" font-weight="700" fill="#9A858C" letter-spacing="1">GIG_03 // ICE BREAKER</text>
+  <polygon points="794,59 858,59 864,65 864,77 800,77 794,71" fill="#F25252"/>
+  <text x="829" y="72" class="ui" font-size="10.5" font-weight="800" fill="#0E070B" text-anchor="middle" letter-spacing="0.8">RESEARCH</text>
+
+  <text x="620" y="100" class="mono" font-size="13.5" font-weight="800" fill="#F2ECEE">Firmware &amp; Driver RE</text>
+  <line x1="620" y1="111" x2="860" y2="111" stroke="#F25252" stroke-width="0.8" stroke-opacity="0.4"/>
+
+  <text x="620" y="133" class="mono" font-size="10.5" fill="#F25252">&gt; <tspan fill="#F2ECEE">Vendor blob &amp; DT analysis</tspan></text>
+  <text x="620" y="153" class="mono" font-size="10.5" fill="#F25252">&gt; <tspan fill="#9A858C">Register-level bring-up</tspan></text>
+  <text x="620" y="173" class="mono" font-size="10.5" fill="#F25252">&gt; <tspan fill="#9A858C">Ghidra, radare2 &amp; kernel debug</tspan></text>
+  <text x="620" y="193" class="mono" font-size="10.5" fill="#F25252">&gt; <tspan fill="#9A858C">Python diagnostics &amp; scripts</tspan></text>
+
+  <circle cx="624" cy="216" r="3" fill="#F25252" class="dot"/>
+  <text x="634" y="220" class="mono" font-size="9.5" font-weight="700" fill="#F25252">TARGET: ZERO_OPAQUE_ICE</text>
+</svg>

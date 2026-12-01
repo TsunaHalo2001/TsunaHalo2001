@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310">
+  <defs>
+    <radialGradient id="crimsonGlow" cx="32%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#260912"/>
+      <stop offset="55%" stop-color="#14080D"/>
+      <stop offset="100%" stop-color="#0E070B"/>
+    </radialGradient>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#F25252" fill-opacity="0.035"/>
+    </pattern>
+    <clipPath id="outerClip">
+      <polygon points="14,4 886,4 896,14 896,296 886,306 14,306 4,296 4,14"/>
+    </clipPath>
+    <style>
+      .ui { font-family: 'DIN Condensed', 'Barlow Condensed', 'Bahnschrift', 'Arial Narrow', 'Segoe UI', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes cellPulseA {
+        0%, 100% { fill-opacity: 0.14; stroke-opacity: 0.6; }
+        30%, 50% { fill-opacity: 0.36; stroke-opacity: 1; }
+      }
+      @keyframes cellPulseB {
+        0%, 20%, 100% { fill-opacity: 0.14; stroke-opacity: 0.6; }
+        45%, 65% { fill-opacity: 0.36; stroke-opacity: 1; }
+      }
+      @keyframes cellPulseC {
+        0%, 40%, 100% { fill-opacity: 0.14; stroke-opacity: 0.6; }
+        65%, 85% { fill-opacity: 0.36; stroke-opacity: 1; }
+      }
+      @keyframes timerPulse {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+      .cursor { animation: blinkCursor 1s steps(1) infinite; }
+      .c-a { animation: cellPulseA 4.2s ease-in-out infinite; }
+      .c-b { animation: cellPulseB 4.2s ease-in-out infinite; }
+      .c-c { animation: cellPulseC 4.2s ease-in-out infinite; }
+      .t-pulse { animation: timerPulse 2s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Base Dark Crimson-Obsidian Background -->
+  <g clip-path="url(#outerClip)">
+    <rect x="0" y="0" width="900" height="310" fill="url(#crimsonGlow)"/>
+    <rect x="0" y="0" width="900" height="310" fill="url(#scanlines)"/>
+  </g>
+
+  <!-- Outer CP2077 1px Coral-Red Wireframe & Registration Ticks -->
+  <polygon points="14,4 886,4 896,14 896,296 886,306 14,306 4,296 4,14" fill="none" stroke="#F25252" stroke-width="1" stroke-opacity="0.7"/>
+  <polyline points="4,28 4,14 14,4 44,4" fill="none" stroke="#D0ED57" stroke-width="2"/>
+  <polyline points="856,4 886,4 896,14 896,28" fill="none" stroke="#F25252" stroke-width="2"/>
+  <polyline points="4,282 4,296 14,306 44,306" fill="none" stroke="#F25252" stroke-width="2"/>
+  <polyline points="856,306 886,306 896,296 896,282" fill="none" stroke="#4CF2FF" stroke-width="2"/>
+
+  <!-- TOP BAR -->
+  <rect x="24" y="16" width="5" height="24" fill="#F25252"/>
+  <text x="38" y="34" class="ui" font-size="20" font-weight="700" fill="#F25252" letter-spacing="2.2">BREACH PROTOCOL</text>
+  <text x="232" y="34" class="mono" font-size="13" font-weight="700" fill="#4CF2FF" letter-spacing="1.2">// TSUNAHALO2001</text>
+
+  <!-- Top-Right Timer -->
+  <text x="790" y="27" class="ui" font-size="11" font-weight="700" fill="#D0ED57" text-anchor="end" letter-spacing="1.2">BREACH TIME REMAINING</text>
+  <text x="876" y="33" class="mono t-pulse" font-size="20" font-weight="700" fill="#D0ED57" text-anchor="end">24.80</text>
+  <rect x="610" y="37" width="266" height="4" fill="#260912" stroke="#D0ED57" stroke-width="0.6" stroke-opacity="0.5"/>
+  <rect x="610" y="37" width="194" height="4" fill="#D0ED57"/>
+
+  <line x1="24" y1="48" x2="876" y2="48" stroke="#F25252" stroke-width="1" stroke-opacity="0.45"/>
+
+  <!-- LEFT PANEL: CODE MATRIX -->
+  <!-- Acid Lime-Yellow Solid Header Bar -->
+  <polygon points="24,60 345,60 345,84 24,84" fill="#D0ED57"/>
+  <rect x="30" y="67" width="6" height="10" fill="#0E070B"/>
+  <text x="44" y="77" class="ui" font-size="14" font-weight="800" fill="#0E070B" letter-spacing="1.8">CODE MATRIX</text>
+  <text x="336" y="76" class="mono" font-size="10" font-weight="700" fill="#0E070B" text-anchor="end">5x5</text>
+
+  <!-- Matrix Box -->
+  <rect x="24" y="84" width="321" height="206" fill="#110D0C" fill-opacity="0.92" stroke="#D0ED57" stroke-width="1"/>
+
+  <!-- Authentic Translucent Horizontal Active Row Highlight Band (Row 1) & Vertical Col Guide (Col 1) -->
+  <rect x="25" y="133" width="319" height="32" fill="#D0ED57" fill-opacity="0.11"/>
+  <rect x="94" y="85" width="46" height="204" fill="#D0ED57" fill-opacity="0.06"/>
+
+  <!-- 5x5 Hex Grid (Cols: 44, 102, 160, 218, 276; Rows: 98, 136, 174, 212, 250) -->
+  <!-- Row 0 -->
+  <text x="64" y="118" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">1C</text>
+  <rect class="c-a" x="101" y="98" width="34" height="26" fill="#D0ED57" stroke="#D0ED57" stroke-width="1"/>
+  <text x="118" y="117" class="mono" font-size="15" font-weight="800" fill="#D0ED57" text-anchor="middle">55</text>
+  <text x="174" y="118" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">BD</text>
+  <text x="230" y="118" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">E9</text>
+  <text x="286" y="118" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">7A</text>
+
+  <!-- Row 1 (Active Highlighted Row) -->
+  <text x="64" y="155" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.88" text-anchor="middle">BD</text>
+  <rect class="c-b" x="101" y="136" width="34" height="26" fill="#D0ED57" stroke="#D0ED57" stroke-width="1.2"/>
+  <text x="118" y="155" class="mono" font-size="15" font-weight="800" fill="#D0ED57" text-anchor="middle">1C</text>
+  <text x="174" y="155" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.88" text-anchor="middle">7A</text>
+  <rect class="c-c" x="213" y="136" width="34" height="26" fill="#4CF2FF" stroke="#4CF2FF" stroke-width="1.2"/>
+  <text x="230" y="155" class="mono" font-size="15" font-weight="800" fill="#4CF2FF" text-anchor="middle">BD</text>
+  <text x="286" y="155" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.88" text-anchor="middle">55</text>
+
+  <!-- Row 2 -->
+  <text x="64" y="192" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">55</text>
+  <text x="118" y="192" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">E9</text>
+  <text x="174" y="192" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">1C</text>
+  <rect class="c-c" x="213" y="173" width="34" height="26" fill="#4CF2FF" stroke="#4CF2FF" stroke-width="1"/>
+  <text x="230" y="192" class="mono" font-size="15" font-weight="800" fill="#4CF2FF" text-anchor="middle">E9</text>
+  <text x="286" y="192" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">BD</text>
+
+  <!-- Row 3 -->
+  <text x="64" y="229" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">7A</text>
+  <text x="118" y="229" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">BD</text>
+  <text x="174" y="229" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">55</text>
+  <text x="230" y="229" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">1C</text>
+  <text x="286" y="229" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">E9</text>
+
+  <!-- Row 4 -->
+  <text x="64" y="266" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">E9</text>
+  <text x="118" y="266" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">7A</text>
+  <text x="174" y="266" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">BD</text>
+  <text x="230" y="266" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">55</text>
+  <text x="286" y="266" class="mono" font-size="15" font-weight="600" fill="#D0ED57" fill-opacity="0.75" text-anchor="middle">1C</text>
+
+  <!-- RIGHT PANEL -->
+  <!-- TOP-RIGHT: BUFFER -->
+  <rect x="365" y="60" width="511" height="54" fill="#140B10" fill-opacity="0.92" stroke="#F25252" stroke-width="1" stroke-opacity="0.75"/>
+  <text x="380" y="80" class="ui" font-size="13" font-weight="700" fill="#F25252" letter-spacing="1.6">BUFFER</text>
+  <text x="862" y="80" class="mono" font-size="10.5" fill="#9A858C" text-anchor="end">SLOTS: 4 / 5</text>
+
+  <!-- Buffer 5 Square Slots -->
+  <rect x="380" y="87" width="38" height="20" fill="#D0ED57" fill-opacity="0.16" stroke="#D0ED57" stroke-width="1"/>
+  <text x="399" y="101" class="mono" font-size="12" font-weight="800" fill="#D0ED57" text-anchor="middle">55</text>
+
+  <rect x="424" y="87" width="38" height="20" fill="#D0ED57" fill-opacity="0.16" stroke="#D0ED57" stroke-width="1"/>
+  <text x="443" y="101" class="mono" font-size="12" font-weight="800" fill="#D0ED57" text-anchor="middle">1C</text>
+
+  <rect x="468" y="87" width="38" height="20" fill="#4CF2FF" fill-opacity="0.16" stroke="#4CF2FF" stroke-width="1"/>
+  <text x="487" y="101" class="mono" font-size="12" font-weight="800" fill="#4CF2FF" text-anchor="middle">BD</text>
+
+  <rect x="512" y="87" width="38" height="20" fill="#4CF2FF" fill-opacity="0.16" stroke="#4CF2FF" stroke-width="1"/>
+  <text x="531" y="101" class="mono" font-size="12" font-weight="800" fill="#4CF2FF" text-anchor="middle">E9</text>
+
+  <rect x="556" y="87" width="38" height="20" fill="none" stroke="#9A858C" stroke-width="1" stroke-dasharray="3 2" stroke-opacity="0.6"/>
+  <text x="862" y="101" class="mono" font-size="11" font-weight="700" fill="#D0ED57" text-anchor="end">BREACH_READY</text>
+
+  <!-- MID-RIGHT: SEQUENCE REQUIRED TO UPLOAD -->
+  <polygon points="365,124 876,124 876,148 365,148" fill="#D0ED57"/>
+  <rect x="371" y="131" width="6" height="10" fill="#0E070B"/>
+  <text x="385" y="141" class="ui" font-size="14" font-weight="800" fill="#0E070B" letter-spacing="1.6">SEQUENCE REQUIRED TO UPLOAD</text>
+
+  <rect x="365" y="148" width="511" height="102" fill="#110D0C" fill-opacity="0.92" stroke="#D0ED57" stroke-width="1"/>
+
+  <!-- Daemon Row 1 -->
+  <rect x="376" y="156" width="58" height="22" fill="#D0ED57" fill-opacity="0.12" stroke="#D0ED57" stroke-width="0.8"/>
+  <text x="405" y="171" class="mono" font-size="11" font-weight="700" fill="#D0ED57" text-anchor="middle">55 1C</text>
+  <text x="446" y="167" class="mono" font-size="11" font-weight="700" fill="#F2ECEE">DATAMINE_V1 // KERNEL_PORT</text>
+  <text x="446" y="179" class="mono" font-size="9.5" fill="#9A858C">Lenovo TB-7304X · Linux 6.1.9+ ARM64</text>
+  <text x="864" y="171" class="mono" font-size="10.5" font-weight="700" fill="#D0ED57" text-anchor="end">INSTALLED</text>
+
+  <line x1="376" y1="183" x2="864" y2="183" stroke="#F25252" stroke-width="0.6" stroke-opacity="0.3"/>
+
+  <!-- Daemon Row 2 -->
+  <rect x="376" y="188" width="58" height="22" fill="#D0ED57" fill-opacity="0.12" stroke="#D0ED57" stroke-width="0.8"/>
+  <text x="405" y="203" class="mono" font-size="11" font-weight="700" fill="#D0ED57" text-anchor="middle">1C BD</text>
+  <text x="446" y="199" class="mono" font-size="11" font-weight="700" fill="#F2ECEE">ICEPICK // DRIVER_RE</text>
+  <text x="446" y="211" class="mono" font-size="9.5" fill="#9A858C">DTS / DTSI · C / C++ · Ghidra · radare2</text>
+  <text x="864" y="203" class="mono" font-size="10.5" font-weight="700" fill="#D0ED57" text-anchor="end">INSTALLED</text>
+
+  <line x1="376" y1="215" x2="864" y2="215" stroke="#F25252" stroke-width="0.6" stroke-opacity="0.3"/>
+
+  <!-- Daemon Row 3 -->
+  <rect x="376" y="220" width="58" height="22" fill="#4CF2FF" fill-opacity="0.12" stroke="#4CF2FF" stroke-width="0.8"/>
+  <text x="405" y="235" class="mono" font-size="11" font-weight="700" fill="#4CF2FF" text-anchor="middle">BD E9</text>
+  <text x="446" y="231" class="mono" font-size="11" font-weight="700" fill="#F2ECEE">OPTICS_UI // FLUTTER_DEV</text>
+  <text x="446" y="243" class="mono" font-size="9.5" fill="#9A858C">Flutter · Dart · Custom UI/UX · Python</text>
+  <text x="864" y="235" class="mono" font-size="10.5" font-weight="700" fill="#4CF2FF" text-anchor="end">INSTALLED</text>
+
+  <!-- BOTTOM-RIGHT: Netrunner Identity Bar -->
+  <rect x="365" y="260" width="511" height="30" fill="#140B10" fill-opacity="0.95" stroke="#F25252" stroke-width="1" stroke-opacity="0.75"/>
+  <rect x="365" y="260" width="5" height="30" fill="#F25252"/>
+  <text x="380" y="279" class="mono" font-size="11.5" font-weight="700" fill="#F2ECEE">JOAN VILLAMIL <tspan fill="#F25252">//</tspan> <tspan fill="#4CF2FF">EMBEDDED LINUX · KERNEL · FLUTTER</tspan></text>
+  <rect x="858" y="269" width="8" height="12" fill="#D0ED57" class="cursor"/>
+</svg>
